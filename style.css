@@ -1,0 +1,48 @@
+body {
+    background-color: #1a1a1a;
+    color: #eee;
+    font-family: 'Courier New', Courier, monospace;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    overflow: hidden;
+}
+
+#game-container {
+    position: relative;
+    text-align: center;
+}
+
+#bonus-desc {
+    position: absolute;
+    left: -200px; /* encore plus à gauche du canvas */
+    top: 60px;
+    width: 160px;
+    text-align: left;
+    line-height: 1.4;
+    overflow: visible;
+}
+
+#bonus-desc p {
+    white-space: nowrap; 
+    margin: 2px 0;
+}
+
+#bonus-desc .bonus-life { color: #0f0; }
+#bonus-desc .bonus-inv { color: #ff0; }
+#bonus-desc .bonus-bomb { color: #a0f; }
+
+canvas {
+    background-color: #000;
+    border: 4px solid #fff;
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.2);
+    display: block;
+    margin: 0 auto;
+}
+
+h1 {
+    text-shadow: 2px 2px 0px #ff0055;
+    margin-bottom: 10px;
+}
